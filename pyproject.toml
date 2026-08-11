@@ -1,0 +1,15 @@
+[project]
+name = "traffic_crisis_negotiator"
+version = "0.1.0"
+description = "A prototype multi-agent AI system for autonomous traffic crisis management."
+authors = [{ name = "Bharath" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+[project.dependencies]
+python-docx = "*"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
