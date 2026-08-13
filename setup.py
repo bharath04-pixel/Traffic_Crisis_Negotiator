@@ -6,7 +6,7 @@ setup(
     description="A prototype multi-agent AI system for autonomous traffic crisis management.",
     author="Bharath",
     packages=find_packages(),
-    python_requires=">\03.11",
+    python_requires=">=3.11",
     install_requires=[
         "python-docx",
     ],
